@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valoriza Local Mídia | Reputação e Google Maps em Rondonópolis</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="container">
+            <h1>Valoriza Local Mídia</h1>
+            <nav>
+                <ul class="menu">
+                    <li><a href="#solucoes">Soluções</a></li>
+                    <li><a href="#simulador">Simulador de Planos</a></li>
+                    <li><a href="#resultados">Resultados</a></li>
+                    <li><a href="#contato">Solicitar Diagnóstico</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2>Transforme o atendimento da sua empresa em avaliações 5 estrelas no Google</h2>
+                <p>Ajudamos comércios e clínicas de Rondonópolis a dominarem as buscas locais no Google Maps com tecnologia NFC, QR Code e capacitação de equipe.</p>
+                <a href="#contato" class="btn-destaque">Quero um Diagnóstico Gratuito</a>
+            </div>
+        </section>
+
+        <section id="solucoes" class="secao">
+            <div class="container">
+                <h2>Nossos 3 Pilares de Crescimento</h2>
+                <div class="cards-pilares">
+                    <article class="card">
+                        <h3>1. Google Perfil da Empresa</h3>
+                        <p>Otimização completa de SEO local, fotos estratégicas, horários, palavras-chave e gestão de respostas para colocar sua empresa no topo do mapa.</p>
+                    </article>
+                    <article class="card">
+                        <h3>2. Placas NFC & QR Code</h3>
+                        <p>Displays físicos personalizados para balcão e mesas. O cliente encosta o celular e avalia sua empresa no Google em menos de 10 segundos.</p>
+                    </article>
+                    <article class="card">
+                        <h3>3. Treinamento de Equipe</h3>
+                        <p>Capacitação prática para atendentes e vendedores encantarem o cliente na ponta e pedirem avaliações de forma natural e eficaz.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="simulador" class="secao secao-clara">
+            <div class="container">
+                <h2>Monte seu Pacote Sob Medida</h2>
+                <p>Filtre por área, ordene por investimento e simule o orçamento para o seu negócio:</p>
+
+                <div class="controles-simulador">
+                    <div>
+                        <label for="filtro-categoria">Filtrar por Pilar:</label>
+                        <select id="filtro-categoria">
+                            <option value="todos">Todos os Serviços</option>
+                            <option value="maps">Google Maps & SEO</option>
+                            <option value="hardware">Placas NFC / QR Code</option>
+                            <option value="treinamento">Treinamento de Equipe</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="ordenar-preco">Ordenar por:</label>
+                        <select id="ordenar-preco">
+                            <option value="padrao">Ordem Recomendada</option>
+                            <option value="menor">Menor Investimento</option>
+                            <option value="maior">Maior Investimento</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="lista-servicos" class="grid-servicos"></div>
+
+                <div class="resumo-orcamento">
+                    <h3>Resumo da Simulação</h3>
+                    <p id="itens-selecionados">Nenhum serviço selecionado ainda.</p>
+                    <p class="valor-total">Investimento Estimado: <strong id="total-orcamento">R$ 0,00</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="resultados" class="secao">
+            <div class="container">
+                <h2>Por que investir na reputação local?</h2>
+                <ul class="lista-beneficios">
+                    <li><strong>+70% de cliques:</strong> Empresas nas 3 primeiras posições do Google Maps recebem a maioria das ligações e rotas.</li>
+                    <li><strong>Prova Social Real:</strong> Clientes confiam mais em negócios com nota acima de 4,7 e avaliações recentes.</li>
+                    <li><strong>Sem mensalidade abusiva de anúncios:</strong> Estrutura orgânica que continua atraindo clientes todos os dias.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contato" class="secao secao-clara">
+            <div class="container">
+                <h2>Solicite uma Visita Técnica em Rondonópolis</h2>
+                <form id="form-diagnostico" action="#" method="POST">
+                    <fieldset>
+                        <legend>1. Dados do Responsável</legend>
+
+                        <div>
+                            <label for="nome">Nome Completo *</label>
+                            <input type="text" id="nome" name="nome" placeholder="Ex: Carlos Eduardo" required minlength="5">
+                        </div>
+
+                        <div>
+                            <label for="telefone">WhatsApp para Contato *</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(66) 99999-0000" required>
+                        </div>
+
+                        <div>
+                            <label for="email">E-mail Comercial *</label>
+                            <input type="email" id="email" name="email" placeholder="contato@suaempresa.com.br" required>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>2. Dados da Empresa</legend>
+
+                        <div>
+                            <label for="empresa">Nome da Empresa *</label>
+                            <input type="text" id="empresa" name="empresa" placeholder="Ex: Clínica Sorriso Rondonópolis" required minlength="3">
+                        </div>
+
+                        <div>
+                            <label for="cnpj">CNPJ (Validação Automática) *</label>
+                            <input type="text" id="cnpj" name="cnpj" placeholder="00.000.000/0000-00" required>
+                        </div>
+
+                        <div>
+                            <label for="segmento">Segmento do Negócio *</label>
+                            <select id="segmento" name="segmento" required>
+                                <option value="" disabled selected>Selecione o segmento...</option>
+                                <option value="alimentacao">Restaurante / Cafeteria / Lanchonete</option>
+                                <option value="saude">Clínica / Odontologia / Estética</option>
+                                <option value="varejo">Loja de Varejo / Comércio Local</option>
+                                <option value="servicos">Oficina / Prestação de Serviços</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label>Já possui Perfil no Google Maps?</label>
+                            <input type="radio" id="maps-sim" name="possui_maps" value="sim" checked>
+                            <label for="maps-sim">Sim, mas precisa melhorar</label>
+
+                            <input type="radio" id="maps-nao" name="possui_maps" value="nao">
+                            <label for="maps-nao">Não possui ainda</label>
+                        </div>
+
+                        <div>
+                            <label for="observacoes">Principal desafio atual no atendimento:</label>
+                            <textarea id="observacoes" name="observacoes" rows="3" placeholder="Ex: Temos muitos clientes satisfeitos, mas poucos avaliam no Google..."></textarea>
+                        </div>
+                    </fieldset>
+
+                    <div class="acoes-form">
+                        <button type="submit">Solicitar Diagnóstico</button>
+                        <button type="reset" id="btn-limpar">Limpar Dados</button>
+                    </div>
+                </form>
+
+                <div id="feedback-envio" class="feedback-sucesso" hidden></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p><strong>Valoriza Local Mídia</strong> — Rondonópolis, MT</p>
+            <p>Projeto Integrador: Empreendedorismo & Algoritmos (IFMT)</p>
+        </div>
+    </footer>
+
+</body>
+</html>
